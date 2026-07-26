@@ -1,0 +1,6 @@
+name: FarsiFixer
+main: mrlemonir\farsifixer\Main
+version: 1.0.0
+api: ["5.0.0"]
+author: MrLeMoNIR
+description: Fixes Persian and Arabic letter shaping and right to left direction in chat, forms and titles
